@@ -6,16 +6,19 @@
 *.gen/
 *.ip_user_files/
 .Xil/
+vitis_ws/
 
-# Temporary files
+# Temporary and build artifacts
 *.log
 *.jou
 *.str
 *.wdb
+*.pb
 *.tmp
 *.bak
 *.dcp
 *.bit
+*.xsa
 
-# VS Code
+# IDE
 .vscode/
