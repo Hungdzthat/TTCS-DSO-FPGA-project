@@ -1,0 +1,19 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Mon Dec  7 22:58:15 2026
+| Host         : DESKTOP-SUMSVOE running 64-bit major release  (build 9200)
+| Command      : report_cdc -file reports/cdc_report_arty35t.rpt
+| Design       : oscilloscope_top_arty35t
+| Device       : 7a35ti-csg324
+| Speed File   : -1L  PRODUCTION 1.23 2018-06-13
+---------------------------------------------------------------------------------------------------------
+
+CDC Report
+
+Severity  Source Clock      Destination Clock  CDC Type                 Exceptions               Endpoints  Safe  Unsafe  Unknown  No ASYNC_REG  
+--------  ----------------  -----------------  -----------------------  -----------------------  ---------  ----  ------  -------  ------------  
+Warning   sys_clk_pin       clk_pix_unbuf      No Common Period         Max Delay Datapath Only         20    20       0        0             0  
+Info      input port clock  clk_pix_unbuf      No Common Primary Clock  False Path                       1     1       0        0             0  
+Info      input port clock  sys_clk_pin        No Common Primary Clock  False Path                       7     7       0        0             0  
+

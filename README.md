@@ -4,18 +4,20 @@
 
 ## Cấu trúc thư mục
 
-| Thư mục / Tệp | Nội dung |
+| Thư mục | Nội dung |
 | :--- | :--- |
-| `dso_arty_a7_35t.xpr` | Tệp dự án Vivado 2022.2 |
-| `dso_arty_a7_35t.srcs/sources_1/new/` | 5 mô-đun RTL lõi DSO (Top/MMCM/Timebase, XADC DRP, Trigger 5 pha, Ping-Pong BRAM, VGA) |
-| `dso_arty_a7_35t.srcs/constrs_1/new/` | Tệp ràng buộc chân vật lý `Arty_A7_35T_PmodVGA.xdc` và ràng buộc CDC |
-| `dso_arty_a7_35t.srcs/sim_1/new/` | Testbench toàn trình (`tb_oscilloscope_top_arty35t.v`, `design.txt`) và 4 Unit Testbench |
-| `Bao_Cao_DSO_FPGA_Arty_A7_35T.pdf` | Báo cáo Thực tập cơ sở 2 hoàn chỉnh (73 trang) |
+| `rtl/` | 5 mô-đun RTL lõi DSO (Top/MMCM/Timebase, XADC DRP, Trigger 5 pha, Ping-Pong BRAM, VGA) |
+| `constrs/` | Tệp ràng buộc chân vật lý `Arty_A7_35T_PmodVGA.xdc` và ràng buộc đồng bộ CDC |
+| `tb/` | Testbench toàn trình (`tb_oscilloscope_top_arty35t.v`, `design.txt`) và 4 Unit Testbench |
+| `vivado/` | Tệp dự án Vivado 2022.2 (`dso_arty_a7_35t.xpr`) |
+| `reports/` | Báo cáo Vivado sau đặt mạch đi dây (Utilization, Timing, CDC, Power, DRC) và nhật ký XSim |
+| `results/` | Ảnh chụp kết quả 7 phép đo thực nghiệm trên bo Arty A7-35T kết hợp máy phát Hameg HM 8030-5 |
+| `docs/` | Báo cáo Thực tập cơ sở 2 hoàn chỉnh (`Bao_Cao_DSO_FPGA_Arty_A7_35T.pdf`, 73 trang) |
 
 ## Mô phỏng và nạp bo
 
-1. Mở tệp `dso_arty_a7_35t.xpr` bằng Vivado 2022.2.
-2. Chạy `Run Behavioral Simulation` rồi bấm `Run All (F3)` để mô phỏng toàn trình `34 ms` với dữ liệu sin trong `design.txt` (hoặc đặt từng tệp `tb_*.v` làm Top để chạy riêng 4 Unit Testbench).
+1. Mở tệp `vivado/dso_arty_a7_35t.xpr` bằng Vivado 2022.2.
+2. Chạy `Run Behavioral Simulation` rồi bấm `Run All (F3)` để mô phỏng toàn trình `34 ms` với dữ liệu sin trong `tb/design.txt` (hoặc đặt từng tệp `tb/tb_*.v` làm Top để chạy riêng 4 Unit Testbench).
 3. Cắm Pmod VGA vào hai cổng `JB` và `JC`, nối tín hiệu đo đơn cực `0 – 3,32 V` vào chân `A0` và dây `GND` vào hàng `J7` (bật `OFFSET ON` khi đo sóng xoay chiều).
 4. Chạy `Generate Bitstream`, vào `Hardware Manager` nạp lên bo Arty A7-35T và điều khiển bằng `SW[1:0]` (Timebase `/1`, `/5`, `/20`, `/100`), `SW2` (Auto/Single Shot), `SW3` (sườn lên/xuống), `BTN0/BTN1` (ngưỡng Trigger).
 
