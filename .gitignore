@@ -1,0 +1,21 @@
+# Vivado generated directories
+*.runs/
+*.cache/
+*.sim/
+*.hw/
+*.gen/
+*.ip_user_files/
+.Xil/
+
+# Temporary files
+*.log
+*.jou
+*.str
+*.wdb
+*.tmp
+*.bak
+*.dcp
+*.bit
+
+# VS Code
+.vscode/
