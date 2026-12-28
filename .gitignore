@@ -1,24 +1,20 @@
-# Vivado generated directories
-*.runs/
-*.cache/
-*.sim/
-*.hw/
-*.gen/
-*.ip_user_files/
-.Xil/
-vitis_ws/
-
-# Temporary and build artifacts
-*.log
+# Vivado generated files & caches
 *.jou
+*.log
 *.str
-*.wdb
 *.pb
+*.wdb
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+.Xil/
+vivado*.backup.*
+xsim.dir/
+
+# OS & Editor temporary files
+.DS_Store
+Thumbs.db
 *.tmp
 *.bak
-*.dcp
-*.bit
-*.xsa
-
-# IDE
-.vscode/
